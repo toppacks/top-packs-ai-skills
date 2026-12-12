@@ -50,7 +50,7 @@
     <p class="facts"><b>12</b> word searches · <b>12</b> Sudoku · <b>10</b> mazes · <b>48</b> scrambles<br>Full answer keys included · 8.5×11 in · 300 ppi print-ready</p>
     <a class="buy" href="https://toppacks.gumroad.com/l/dosyd?utm_source=links-page&amp;utm_medium=bio&amp;utm_campaign=puzzle-ready-book-personal">Get the book — $9</a>
     <a class="sample" href="https://toppacks.gumroad.com/l/erykgn?utm_source=links-page&amp;utm_medium=bio&amp;utm_campaign=puzzle-free-sample">See sample pages first — free</a>
-    <p class="note">Instant PDF download · 30-day guarantee on file defects</p>
+    <p class="note">Instant PDF download · 30-day guarantee on file defects<br>Prices before local tax; tax may be added at checkout depending on your country.</p>
   </section>
 
   <h2>For creators &amp; sellers</h2>
@@ -183,5 +183,19 @@
     <a href="https://toppacks.gumroad.com/?utm_source=links-page&amp;utm_medium=bio&amp;utm_campaign=store">toppacks.gumroad.com</a>
   </footer>
 </div>
+<script>
+(function () {
+  var allowed = { ig: 1, pin: 1, tt: 1, th: 1, fb: 1, yt: 1 };
+  var s = new URLSearchParams(location.search).get('s');
+  var source = allowed[s] ? s : 'links-page';
+  document.querySelectorAll('a[href*="gumroad.com"]').forEach(function (a) {
+    try {
+      var u = new URL(a.href);
+      u.searchParams.set('utm_source', source);
+      a.href = u.toString();
+    } catch (e) {}
+  });
+})();
+</script>
 </body>
 </html>
