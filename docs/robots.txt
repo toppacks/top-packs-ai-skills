@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toppacks.github.io/top-packs-ai-skills/sitemap.xml
